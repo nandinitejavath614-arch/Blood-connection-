@@ -1,0 +1,21 @@
+import numpy as np
+import matplotlib.pyplot as plt
+n_trials = 100       
+n = 20              
+p = 0.05            
+
+data = np.random.binomial(n, p, n_trials)
+
+
+plt.hist(data, bins=range(0, max(data)+2), edgecolor='black')
+plt.title("Frequency Distribution of Defective Items")
+plt.xlabel("Number of Defective Items")
+plt.ylabel("Frequency")
+plt.show()
+
+
+mean = np.mean(data)
+variance = np.var(data)
+
+print("Sample Mean:", mean)
+print("Sample Variance:", variance)
